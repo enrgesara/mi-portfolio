@@ -6,7 +6,7 @@ Este es mi portfolio personal y profesional, creado para demostrar mis habilidad
 
 ##  Enlace a la Página Publicada
 Puedes visitar la versión en vivo del portfolio en el siguiente enlace:
-https://github.com/enrgesara/mi-portfolio
+https://enrgesara.github.io/mi-portfolio/
 
 ##  Tecnologías Utilizadas
 * **HTML5:** Estructura del contenido.
